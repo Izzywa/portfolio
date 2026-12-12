@@ -25,7 +25,9 @@ export default function Projects(props){
                 'Microsoft SQL Server',
                 'REST APIs',
                 'Postman',
-                'JIRA'
+                'JIRA',
+                'GitHub Actions',
+                'GitHub'
             ],
             otherResources: [
                 {
