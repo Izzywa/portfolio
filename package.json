@@ -14,7 +14,7 @@
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-scripts": "^5.0.1",
-    "swiper": "^11.1.15",
+    "swiper": "^12.1.2",
     "web-vitals": "^4.2.4"
   },
   "scripts": {
@@ -23,7 +23,8 @@
     "test": "react-scripts test",
     "eject": "react-scripts eject",
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d build"
+    "deploy": "gh-pages -d build",
+    "postinstall": "patch-package"
   },
   "eslintConfig": {
     "extends": [
@@ -46,6 +47,10 @@
   "devDependencies": {
     "@babel/plugin-proposal-private-property-in-object": "^7.21.11",
     "@babel/plugin-transform-private-property-in-object": "^7.25.9",
-    "gh-pages": "^6.2.0"
+    "gh-pages": "^6.2.0",
+    "patch-package": "^8.0.0"
+  },
+  "overrides": {
+    "websocket-driver": "^0.8.3"
   }
 }

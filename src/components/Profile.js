@@ -10,7 +10,7 @@ export default function Profile(props) {
   const workEmail = " ismail.izzatulnajwa@gmail.com";
   const profileDesc =
     "I am a Software Developer with a background in healthcare and experience developing enterprise applications using C#, ASP.NET Core, SQL Server, React, and TypeScript. My healthcare experience has shaped my appreciation for understanding user needs, solving practical problems, and building applications that are reliable, accessible, and intuitive. " +
-    +"I enjoy working on backend development, API integrations, and application functionality, while continuously expanding my skills in software engineering, automated testing, and development automation. I am passionate about creating meaningful software solutions and improving the way people interact with technology.";
+    "I enjoy working on backend development, API integrations, and application functionality, while continuously expanding my skills in software engineering, automated testing, and development automation. I am passionate about creating meaningful software solutions and improving the way people interact with technology.";
 
   const EducationList = [
     {
@@ -223,19 +223,21 @@ export default function Profile(props) {
 
   function LargeViewComponent() {
     return (
-      <div className="row">
-        <div className="col-lg-4 col-12">
-          <h6 className="profile-side-title">work experience</h6>
-          <WorkExpDiv />
+      <>
+        <div className="row">
+          <div className="col-lg-4 col-12">
+            <h6 className="profile-side-title">work experience</h6>
+            <WorkExpDiv />
+          </div>
+          <div className="col-lg-4 col-12">
+            <ProfileDiv />
+          </div>
+          <div className="col-lg-4 col-12">
+            <h6 className="profile-side-title">education</h6>
+            <EduDiv />
+          </div>
         </div>
-        <div className="col-lg-4 col-12">
-          <ProfileDiv />
-        </div>
-        <div className="col-lg-4 col-12">
-          <h6 className="profile-side-title">education</h6>
-          <EduDiv />
-        </div>
-      </div>
+      </>
     );
   }
 

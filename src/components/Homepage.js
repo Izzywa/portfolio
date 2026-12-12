@@ -4,9 +4,9 @@ import Profile from "./Profile";
 import Projects from "./Projects";
 import Home2 from "./Home2";
 
-export default function Homepage(props) {
-    const page = ['Profile', 'Home', 'Projects']
+const page = ['Profile', 'Home', 'Projects']
 
+export default function Homepage(props) {
     const [pagenum, setPagenum] = useState(1)
     function goToPrevPage() {
         if (pagenum - 1 < 0) {
@@ -43,7 +43,7 @@ export default function Homepage(props) {
                     <Home/>
                 )
         }
-    }, [pagenum, page])
+    }, [pagenum])
 
     return (
         <div>

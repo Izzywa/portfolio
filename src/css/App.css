@@ -202,7 +202,6 @@ html, body {
 .profile-wrapper .contact-div p:first-child {
   cursor: pointer;
 }
-
 @keyframes pop {
   0% {
     transform: scaleX(0) scaleY(0);
