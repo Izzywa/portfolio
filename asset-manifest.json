@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/portfolio/static/css/main.9ab0dcf7.css",
-    "main.js": "/portfolio/static/js/main.1a98a891.js",
+    "main.js": "/portfolio/static/js/main.0aaa71f6.js",
     "static/js/488.69256988.chunk.js": "/portfolio/static/js/488.69256988.chunk.js",
     "static/media/Auction.gif": "/portfolio/static/media/Auction.eb9a5782128976b4f054.gif",
     "static/media/OnBeat.gif": "/portfolio/static/media/OnBeat.03a5dc2639de2c58bf74.gif",
@@ -17,11 +17,11 @@
     "static/media/asp-net-core-c-sharp-logo.jpg": "/portfolio/static/media/asp-net-core-c-sharp-logo.b1206aa0a5ecc1e1622e.jpg",
     "index.html": "/portfolio/index.html",
     "main.9ab0dcf7.css.map": "/portfolio/static/css/main.9ab0dcf7.css.map",
-    "main.1a98a891.js.map": "/portfolio/static/js/main.1a98a891.js.map",
+    "main.0aaa71f6.js.map": "/portfolio/static/js/main.0aaa71f6.js.map",
     "488.69256988.chunk.js.map": "/portfolio/static/js/488.69256988.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.9ab0dcf7.css",
-    "static/js/main.1a98a891.js"
+    "static/js/main.0aaa71f6.js"
   ]
 }
