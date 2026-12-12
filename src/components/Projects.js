@@ -8,9 +8,72 @@ import Sunlight from '../images/Sunlight.gif';
 import Banknote from '../images/banknote_authentication_correct_labels.png';
 import OpenInNewIcon from '@mui/icons-material/OpenInNew';
 import AntibioticDatabase from '../images/statisticsGif.gif'
+import ExploreStrategy from '../images/explore_strategy_boxplot.png';
+import NetworkIntrusion from '../images/network_intrusion.png';
 
 export default function Projects(props){
     const projectsList = [
+        {
+            title: 'Software Design and Programming Coursework',
+            image: ExploreStrategy,
+            tools: [
+                'Java',
+                'Gradle',
+                'JUnit 5',
+                'Python 3',
+                'Matplotlib'
+            ],
+            otherResources: [
+                {
+                    name: 'Gradle',
+                    link: 'https://gradle.org/'
+                },
+                {
+                    name: 'JUnit 5',
+                    link: 'https://junit.org/junit5/'
+                },
+                {
+                    name: 'Matplotlib',
+                    link: 'https://matplotlib.org/'
+                }
+            ],
+            description:
+            'A team coursework project that explores and compares strategies for navigating a changing graph environment. ' +
+            'The Java application uses interchangeable exploration and escape strategies, with JUnit tests and Python visualisations ' +
+            'to benchmark algorithm performance.',
+            link: 'https://github.com/Izzywa/Software-design-and-programming-Coursework'
+        },
+        {
+            title: 'Network Malicious Activity Analysis',
+            image: NetworkIntrusion,
+            tools: [
+                'Python',
+                'Scapy',
+                'manuf',
+                'NetworkX',
+                'Matplotlib',
+                'NumPy'
+            ],
+            otherResources: [
+                {
+                    name: 'Scapy',
+                    link: 'https://scapy.net/'
+                },
+                {
+                    name: 'NetworkX',
+                    link: 'https://networkx.org/'
+                },
+                {
+                    name: 'Matplotlib',
+                    link: 'https://matplotlib.org/'
+                }
+            ],
+            description:
+            'An information security assignment analysing a packet capture to investigate suspected malicious network activity. ' +
+            'Python tools parse and visualise packet and host relationships to support the findings in an incident report; ' +
+            'the observed indicators are investigative evidence, not proof of ransomware encryption.',
+            link: 'https://github.com/Izzywa/Information-Security-Assignment'
+        },
         {
             title: 'This Portfolio!',
             image: Portfolio,

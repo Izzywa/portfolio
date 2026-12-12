@@ -1,6 +1,8 @@
 import React, { Fragment } from "react";
 import Masonry from '@mui/lab/Masonry';
 import AntibioticDatabase from '../images/statisticsGif.gif'
+import asp from '../images/asp-net-core-c-sharp-logo.jpg'
+import graphql from '../images/graphql.png'
 import GithubActions from '../images/github_actions.png'
 import MySQL from '../images/mysql_sample.gif'
 import UnitTest from '../images/unit_test.png'
@@ -20,12 +22,22 @@ export default function Home2(props) {
             alt: 'sample of react'
         },
         {
+            label: 'C# & ASP.NET Core',
+            img: asp,
+            alt: 'image of asp.net core'
+        },
+        {
+            label: 'GraphQL',
+            img: graphql,
+            alt: 'image of graphql'
+        },
+        {
             label: 'GitHub Actions',
             img: GithubActions,
             alt: 'sample of github actions'
         },
         {
-            label: 'SQL & MySQL',
+            label: 'SQL(MySQL & Microsoft SQL Server)',
             img: MySQL,
             alt: 'sample of mysql'
         },
