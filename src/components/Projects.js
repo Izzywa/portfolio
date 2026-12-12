@@ -10,9 +10,41 @@ import OpenInNewIcon from '@mui/icons-material/OpenInNew';
 import AntibioticDatabase from '../images/statisticsGif.gif'
 import ExploreStrategy from '../images/explore_strategy_boxplot.png';
 import NetworkIntrusion from '../images/network_intrusion.png';
+import ASPNetCoreLogo from '../images/asp-net-core-c-sharp-logo.jpg';
+
 
 export default function Projects(props){
     const projectsList = [
+        {
+            title: 'Insurance Applications (Professional Work)',
+            image: ASPNetCoreLogo,
+            imageAlt: 'Etiqa portal logo',
+            tools: [
+                'C#',
+                'ASP.NET Core Web API',
+                'Microsoft SQL Server',
+                'REST APIs',
+                'Postman',
+                'JIRA'
+            ],
+            otherResources: [
+                {
+                    name: 'ASP.NET Core Web API',
+                    link: 'https://learn.microsoft.com/en-us/aspnet/core/web-api/'
+                },
+                {
+                    name: 'Microsoft SQL Server',
+                    link: 'https://learn.microsoft.com/en-us/sql/sql-server/'
+                }
+            ],
+            description:
+            'Contributed to proprietary insurance applications using C#, ASP.NET Core Web API, and Microsoft SQL Server. ' +
+            'Work included application enhancements, API integrations supporting claims and customer notifications, ' +
+            'SIT/UAT and issue investigation, and stored-procedure and batched-SQL approaches for larger data volumes. ' +
+            'Source code and implementation details are not public.',
+            link: 'https://www.etiqa.com.sg/LoginPortal/#/',
+            linkText: 'Etiqa Login Portal'
+        },
         {
             title: 'Software Design and Programming Coursework',
             image: ExploreStrategy,
@@ -329,11 +361,15 @@ export default function Projects(props){
                     <h4><strong>{item.title}</strong></h4>
                 </div>
                 <div className="col-lg-6 col-12 text-center py-2">
-                    <img className="img-fluid" src={item.image} alt="project example"/>
+                    <img
+                        className="img-fluid"
+                        src={item.image}
+                        alt={item.imageAlt || `${item.title} project preview`}
+                    />
                 </div>
                 <div className="col-lg-6 col-12 project-card-text">
                     <button onClick={() => openNewTab(item.link)}>
-                         - GitHub Link <OpenInNewIcon fontSize="small"/></button>
+                         - {item.linkText || 'GitHub Link'} <OpenInNewIcon fontSize="small"/></button>
                     <p className="py-1">{item.description}</p>
                     <div className="row">
                         <div className="col-6">
